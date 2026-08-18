@@ -89,7 +89,7 @@ window.CONTENT = {
     "about.fact2Label": "Техніки",
     "about.fact2Value": "Олія на полотні; квітковий і декоративний розпис",
     "about.fact3Label": "Виставки",
-    "about.fact3Value": "Персональні: «Незалежна Україна» — музей Юліуша Словацького, «Діалог двох культур», 2022; «Емоції та колір» — Рівненський обласний краєзнавчий музей, 2018. Міжнародний пленер у Кременці за участі художників шести країн, 2018",
+    "about.fact3Value": "Персональні: «Мистецтво під час війни» — Кременецький краєзнавчий музей, 2025; «Незалежна Україна» — музей Юліуша Словацького, «Діалог двох культур», 2022; «Емоції та колір» — Рівненський обласний краєзнавчий музей, 2018. Міжнародний пленер у Кременці за участі художників шести країн, 2018",
     "about.fact4Label": "Майстерня",
     "about.fact4Value": "Кременець, Тернопільська область",
 
@@ -171,7 +171,7 @@ window.CONTENT = {
     "about.fact2Label": "Media",
     "about.fact2Value": "Oil on canvas; floral and decorative painting",
     "about.fact3Label": "Exhibitions",
-    "about.fact3Value": "Solo shows: “Independent Ukraine” — Juliusz Słowacki Museum, “Dialogue of Two Cultures”, 2022; “Emotion and Colour” — Rivne Regional Museum of Local History, 2018. International plein air in Kremenets with artists from six countries, 2018",
+    "about.fact3Value": "Solo shows: “Art in Time of War” — Kremenets Museum of Local History, 2025; “Independent Ukraine” — Juliusz Słowacki Museum, “Dialogue of Two Cultures”, 2022; “Emotion and Colour” — Rivne Regional Museum of Local History, 2018. International plein air in Kremenets with artists from six countries, 2018",
     "about.fact4Label": "Studio",
     "about.fact4Value": "Kremenets, Ternopil region",
 
@@ -243,6 +243,10 @@ window.CONTACTS = {
       Перелік майже напевно неповний: виставки в академії та місцеві
       покази в мережу не потрапили. Художниця має його доповнити.
 
+   ⚠  ВИСТАВКА 2025 РОКУ — з альбому, який надіслала сама художниця
+      (фото експозиції, афіша з її іменем, музейні етикетки). Публікації
+      про неї в мережі немає, тому поле "url" порожнє.
+
    ⚠  НЕ ВНЕСЕНО, бо не підтверджено:
       • фотопленер «Осінь у Кременці» (віртуальна виставка музею
         Ю. Словацького, січень 2022) — у подяках названо Світлану Ткачук,
@@ -252,6 +256,22 @@ window.CONTACTS = {
    ============================================================ */
 
 window.EXHIBITIONS = [
+
+  {
+    year: "2025",
+    date: { uk: "24 жовтня", en: "24 October" },
+    kind: "solo",
+    title: { uk: "«Мистецтво під час війни»", en: "“Art in Time of War”" },
+    place: {
+      uk: "Кременецький краєзнавчий музей",
+      en: "Kremenets Museum of Local History"
+    },
+    note: {
+      uk: "Персональна виставка: живопис і змішана техніка воєнних років — «Пам'ять саду», «Папірушки», «Ціна хліба» та інші роботи.",
+      en: "A solo exhibition of paintings and mixed media from the war years — “Memory of the Garden”, “Paper Apples”, “The Price of Bread” and other works."
+    },
+    url: ""
+  },
 
   {
     year: "2022 →",

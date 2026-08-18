@@ -26,6 +26,15 @@
    • ЯКІСТЬ ФОТО — кадри з публікацій, 480–1600 px. Авторські фото робіт
      будуть помітно кращими.
 
+   ⚠  ЧОТИРИ ПЕРШІ РОБОТИ (2025) — ІНШЕ ДЖЕРЕЛО, НАДІЙНІШЕ.
+   Це кадри з альбому, який надіслала сама художниця: персональна
+   виставка «Мистецтво під час війни», Кременецький краєзнавчий музей,
+   24 жовтня 2025. Назви й роки прочитані з музейних етикеток поруч із
+   роботами, тому вони справжні — окрім «Ластівок»: там етикетка на фото
+   розмита, назва наша, робоча. Техніка й розміри на етикетках не
+   вказані, тому порожні. Фото вирівняні з ракурсу (перспектива),
+   колір не чіпали.
+
    ЗВІДКИ ЯКА РОБОТА (щоб художниці було легше впізнати):
    • vechoriie-2022 — фото з персональної виставки «Незалежна Україна»
      (музей Юліуша Словацького, 2022), сайт mjsk.te.ua; вирізано з кадру
@@ -40,6 +49,62 @@
    ============================================================ */
 
 window.WORKS = [
+
+  {
+    image:  "images/works/pamyat-sadu-2025.jpg",
+    title:  { uk: "Пам'ять саду", en: "Memory of the Garden" },
+    year:   2025,
+    medium: { uk: "", en: "" },
+    size:   "",
+    series: "war",
+    status: "",
+    description: {
+      uk: "З персональної виставки «Мистецтво під час війни», Кременецький краєзнавчий музей, 2025.",
+      en: "From the solo exhibition “Art in Time of War”, Kremenets Museum of Local History, 2025."
+    }
+  },
+
+  {
+    image:  "images/works/papirushky-2025.jpg",
+    title:  { uk: "Папірушки", en: "Paper Apples" },
+    year:   2025,
+    medium: { uk: "", en: "" },
+    size:   "",
+    series: "war",
+    status: "",
+    description: {
+      uk: "З персональної виставки «Мистецтво під час війни», Кременецький краєзнавчий музей, 2025.",
+      en: "From the solo exhibition “Art in Time of War”, Kremenets Museum of Local History, 2025."
+    }
+  },
+
+  {
+    image:  "images/works/tsina-khliba-2025.jpg",
+    title:  { uk: "Ціна хліба", en: "The Price of Bread" },
+    year:   2025,
+    medium: { uk: "", en: "" },
+    size:   "",
+    series: "war",
+    status: "",
+    description: {
+      uk: "З персональної виставки «Мистецтво під час війни», Кременецький краєзнавчий музей, 2025.",
+      en: "From the solo exhibition “Art in Time of War”, Kremenets Museum of Local History, 2025."
+    }
+  },
+
+  {
+    image:  "images/works/lastivky-2025.jpg",
+    title:  { uk: "Ластівки", en: "Swallows" },
+    year:   2025,
+    medium: { uk: "", en: "" },
+    size:   "",
+    series: "war",
+    status: "",
+    description: {
+      uk: "З персональної виставки «Мистецтво під час війни», Кременецький краєзнавчий музей, 2025. Назва робоча: етикетку на фото не вдалося прочитати.",
+      en: "From the solo exhibition “Art in Time of War”, Kremenets Museum of Local History, 2025. Working title: the label in the photograph could not be read."
+    }
+  },
 
   {
     image:  "images/works/vechoriie-2022.jpg",
@@ -174,7 +239,8 @@ window.SERIES = [
   { key: "landscape", label: { uk: "Пейзаж",          en: "Landscape" } },
   { key: "still-life",label: { uk: "Натюрморт",       en: "Still life" } },
   { key: "portrait",  label: { uk: "Портрет",         en: "Portrait" } },
-  { key: "decor",     label: { uk: "Розпис",          en: "Painted objects" } }
+  { key: "decor",     label: { uk: "Розпис",          en: "Painted objects" } },
+  { key: "war",       label: { uk: "Під час війни",   en: "In wartime" } }
 ];
 
 
